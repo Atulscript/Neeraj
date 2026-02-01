@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact - Let’s Collaborate | Neeraj Chauhan</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="icon" href="images/profile_3.jpg" type="image/jpeg">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A2540",
+                        "accent": "#137fec",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#020617",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply selection:bg-accent/30 scroll-smooth;
+            }
+        }
+        .hero-image-mask {
+            mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+        }
+        .logo-mark {
+            background: linear-gradient(135deg, #0A2540 0%, #137fec 100%);
+        }
+        #back-to-top {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-in-out;
+        }
+        #back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        .header-scrolled {
+            @apply py-3 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md shadow-lg border-slate-200/40 dark:border-slate-800/40;
+        }
+        .header-scrolled .logo-container {
+            @apply scale-90;
+        }
+        .nav-link {
+            @apply relative text-slate-600 dark:text-slate-300 text-sm font-bold transition-all duration-500 ease-in-out hover:text-accent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#0d141b] dark:text-slate-50 transition-colors duration-200">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden" id="top">
+        <header
+            class="sticky top-0 z-50 w-full bg-white/0 dark:bg-background-dark/0 border-b border-transparent px-6 md:px-12 lg:px-24 xl:px-40 py-6 transition-all duration-500 ease-in-out"
+            id="main-header">
+            <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+                <div class="flex items-center gap-4 logo-container transition-transform duration-500">
+                    <img src="images/profile_3.jpg"
+                        class="w-12 h-12 rounded-xl object-cover shadow-lg shadow-primary/20" alt="Neeraj Chauhan">
+                    <div class="flex flex-col">
+                        <h2 class="text-primary dark:text-white text-lg font-extrabold leading-none tracking-tight">
+                            Neeraj Chauhan</h2>
+                        <span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mt-1">HR
+                            Leader</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 md:gap-8">
+                    <nav class="hidden md:flex items-center gap-9">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="about.html">About</a>
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </nav>
+                    <div class="flex items-center gap-3">
+                        <button
+                            class="hidden md:flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-11 px-5 bg-primary text-white text-sm font-bold leading-normal hover:bg-slate-800 transition-all">
+                            <span class="truncate">Let's Connect</span>
+                        </button>
+                        <button id="mobile-menu-btn"
+                            class="md:hidden p-2 text-primary dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors">
+                            <span class="material-symbols-outlined text-2xl">menu</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Mobile Menu Overlay -->
+                <div id="mobile-menu"
+                    class="fixed inset-0 z-[60] bg-white/95 dark:bg-background-dark/95 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none">
+                    <button id="close-menu-btn"
+                        class="absolute top-6 right-6 p-2 text-slate-500 hover:text-primary dark:hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">close</span>
+                    </button>
+                    <nav class="flex flex-col items-center gap-8">
+                        <a href="index.html"
+                            class="text-3xl font-bold text-slate-600 dark:text-slate-300 hover:text-accent transition-colors">Home</a>
+                        <a href="about.html"
+                            class="text-3xl font-bold text-slate-600 dark:text-slate-300 hover:text-accent transition-colors">About</a>
+                        <a href="contact.html"
+                            class="text-3xl font-bold text-primary dark:text-white hover:text-accent transition-colors">Contact</a>
+                    </nav>
+                    <button
+                        class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-primary text-white text-lg font-bold shadow-xl hover:bg-slate-800 transition-all mt-4">
+                        <span class="truncate">Let's Connect</span>
+                    </button>
+                </div>
+        </header>
+        <main class="flex-1 flex flex-col items-center">
+            <div class="w-full max-w-[1200px] px-6 md:px-20 py-16">
+                <div class="mb-16 text-center md:text-left">
+                    <div class="flex flex-col gap-4 max-w-[800px]">
+                        <h1
+                            class="text-[#0d141b] dark:text-slate-50 text-5xl md:text-6xl font-extrabold leading-tight tracking-[-0.033em] font-display">
+                            Let’s Collaborate</h1>
+                        <p class="text-[#4c739a] dark:text-slate-400 text-xl font-normal leading-relaxed">
+                            As an HR Leader and People Strategy Partner, I help organizations and individuals unlock
+                            their full potential. Reach out to explore how we can work together through these key
+                            engagement streams.
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+                    <div
+                        class="bg-white dark:bg-slate-900/50 p-8 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div
+                            class="size-12 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">business_center</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Consulting &amp; Advisory</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Strategic advisory for high-growth ventures and tailored HR consulting for established firms
+                            seeking transformation.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">rocket_launch</span>
+                                <span class="text-sm font-semibold">Startup Advisory</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">settings_suggest</span>
+                                <span class="text-sm font-semibold">HR Consulting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900/50 p-8 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div
+                            class="size-12 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">account_balance</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Institutional Partnerships</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Partnering with Universities and Colleges to bridge the industry-academia gap and prepare
+                            the next generation of leaders.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">history_edu</span>
+                                <span class="text-sm font-semibold">Academic Workshops</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">diversity_3</span>
+                                <span class="text-sm font-semibold">Strategic Collaborations</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900/50 p-8 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div
+                            class="size-12 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">campaign</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Speaking Engagements</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Inspiring audiences through powerful narratives on leadership, people culture, and
+                            organizational growth.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">record_voice_over</span>
+                                <span class="text-sm font-semibold">Motivational Talks</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">co_present</span>
+                                <span class="text-sm font-semibold">Keynote Sessions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                    <div
+                        class="lg:col-span-7 bg-white dark:bg-slate-900/50 p-8 md:p-10 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div class="mb-8">
+                            <h2 class="text-2xl font-bold mb-2">Send an Inquiry</h2>
+                            <p class="text-slate-500 text-sm">Fill out the form below to start a conversation about your
+                                requirements.</p>
+                        </div>
+                        <form class="flex flex-col gap-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <label class="flex flex-col gap-2">
+                                    <span class="text-[#0d141b] dark:text-slate-200 text-sm font-semibold">Name</span>
+                                    <input
+                                        class="form-input w-full rounded-lg text-[#0d141b] dark:text-slate-50 border-[#cfdbe7] dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-1 focus:ring-primary h-12 placeholder:text-[#4c739a]/50 px-4 text-base transition-all"
+                                        placeholder="Your name" type="text" />
+                                </label>
+                                <label class="flex flex-col gap-2">
+                                    <span class="text-[#0d141b] dark:text-slate-200 text-sm font-semibold">Email
+                                        Address</span>
+                                    <input
+                                        class="form-input w-full rounded-lg text-[#0d141b] dark:text-slate-50 border-[#cfdbe7] dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-1 focus:ring-primary h-12 placeholder:text-[#4c739a]/50 px-4 text-base transition-all"
+                                        placeholder="name@example.com" type="email" />
+                                </label>
+                            </div>
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#0d141b] dark:text-slate-200 text-sm font-semibold">Inquiry
+                                    Stream</span>
+                                <select
+                                    class="form-select w-full rounded-lg text-[#0d141b] dark:text-slate-50 border-[#cfdbe7] dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-1 focus:ring-primary h-12 px-4 text-base transition-all">
+                                    <option value="">Select an engagement type</option>
+                                    <option value="consulting">Consulting &amp; Advisory (Startup/HR)</option>
+                                    <option value="partnership">Institutional Partnership (Uni/College)</option>
+                                    <option value="speaking">Speaking Engagement (Talks/Keynote)</option>
+                                    <option value="other">General Professional Inquiry</option>
+                                </select>
+                            </label>
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#0d141b] dark:text-slate-200 text-sm font-semibold">Message
+                                    Detail</span>
+                                <textarea
+                                    class="form-input w-full rounded-lg text-[#0d141b] dark:text-slate-50 border-[#cfdbe7] dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-1 focus:ring-primary min-h-[160px] placeholder:text-[#4c739a]/50 p-4 text-base transition-all resize-none"
+                                    placeholder="Please describe how we might collaborate..."></textarea>
+                            </label>
+                            <button
+                                class="mt-4 flex w-full md:w-max min-w-[200px] cursor-pointer items-center justify-center rounded-lg h-14 px-10 bg-primary text-white text-base font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20 hover:shadow-primary/40 active:scale-[0.98]"
+                                type="submit">
+                                Submit Inquiry
+                            </button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-col gap-8">
+                        <div
+                            class="p-8 bg-white dark:bg-slate-900/50 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm">
+                            <h3 class="text-[#0d141b] dark:text-slate-50 text-xl font-bold mb-6">Connect Directly</h3>
+                            <div class="flex flex-col gap-6">
+                                <a class="group flex items-center gap-4 text-[#0d141b] dark:text-slate-200 hover:text-primary transition-colors"
+                                    href="mailto:neeraj.highfly@gmail.com">
+                                    <div
+                                        class="size-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+                                        <span class="material-symbols-outlined text-2xl">mail</span>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <span class="text-xs text-slate-500 font-bold uppercase tracking-widest">Email
+                                            Address</span>
+                                        <span class="text-base font-bold">neeraj.highfly@gmail.com</span>
+                                    </div>
+                                </a>
+                                <a class="group flex items-center gap-4 text-[#0d141b] dark:text-slate-200 hover:text-primary transition-colors"
+                                    href="https://linkedin.com/in/neerajchauhan" target="_blank">
+                                    <div
+                                        class="size-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+                                        <svg class="size-6 fill-current" viewBox="0 0 24 24">
+                                            <path
+                                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <span
+                                            class="text-xs text-slate-500 font-bold uppercase tracking-widest">LinkedIn
+                                            Profile</span>
+                                        <span class="text-base font-bold">linkedin.com/in/neerajchauhan</span>
+                                    </div>
+                                </a>
+                                <div class="flex items-center gap-4 text-[#0d141b] dark:text-slate-200">
+                                    <div class="size-12 rounded-full bg-primary/10 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-2xl">location_on</span>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <span class="text-xs text-slate-500 font-bold uppercase tracking-widest">Base
+                                            Location</span>
+                                        <span class="text-base font-bold">Remote / Global Presence</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl overflow-hidden h-[280px] relative border border-slate-200 dark:border-slate-800 group">
+                            <div class="absolute inset-0 bg-slate-200 dark:bg-slate-800 flex items-center justify-center overflow-hidden"
+                                style="background-image: url('images/profile_5.jpg'); background-size: cover; background-position: center;">
+                                <div
+                                    class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors">
+                                </div>
+                                <div
+                                    class="relative bg-white/95 dark:bg-slate-900/95 px-8 py-4 rounded-xl shadow-2xl flex flex-col items-center gap-2">
+                                    <span class="material-symbols-outlined text-primary text-3xl">public</span>
+                                    <span
+                                        class="text-sm font-extrabold uppercase tracking-[0.2em] text-[#0d141b] dark:text-slate-100">Global
+                                        Strategy Partner</span>
+                                    <span class="text-[10px] font-bold text-slate-500 uppercase">Available for
+                                        International Consulting</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer
+            class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-12 px-6 md:px-12 lg:px-24 xl:px-40">
+            <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4 text-primary dark:text-white">
+                    <img src="images/profile_3.jpg" class="w-10 h-10 rounded-lg object-cover" alt="NC">
+                    <span class="text-xl font-extrabold tracking-tight">Neeraj Chauhan</span>
+                </div>
+                <div class="text-slate-500 text-sm font-medium">
+                    © 2024 Neeraj Chauhan
+                </div>
+                <div class="flex items-center gap-4">
+                    <a class="w-10 h-10 rounded-full bg-slate-50 dark:bg-slate-800 flex items-center justify-center text-slate-500 hover:bg-accent hover:text-white transition-all"
+                        href="https://www.linkedin.com" rel="noopener noreferrer" target="_blank">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0-2.761 2.239-5 5-5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </footer>
+        <a class="fixed bottom-8 right-8 w-14 h-14 rounded-full bg-accent text-white flex items-center justify-center shadow-2xl hover:bg-primary transition-all z-50 hover:scale-110 active:scale-95"
+            href="#top" id="back-to-top">
+            <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+        </a>
+        <script>
+            const header = document.getElementById('main-header');
+            const backToTop = document.getElementById('back-to-top');
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            function toggleMenu() {
+                const isClosed = mobileMenu.classList.contains('translate-x-full');
+                if (isClosed) {
+                    mobileMenu.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenu.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
+                    document.body.style.overflow = '';
+                }
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+            closeMenuBtn.addEventListener('click', toggleMenu);
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', toggleMenu);
+            });
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 30) {
+                    header.classList.add('header-scrolled');
+                    header.classList.remove('bg-white/0', 'dark:bg-background-dark/0', 'border-transparent', 'py-6');
+                } else {
+                    header.classList.remove('header-scrolled');
+                    header.classList.add('bg-white/0', 'dark:bg-background-dark/0', 'border-transparent', 'py-6');
+                }
+                if (window.scrollY > 400) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            });
+        </script>
+    </div>
+
+</body>
+
+</html>

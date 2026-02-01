@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Home - Neeraj Chauhan HR Leader</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="icon" href="images/profile_3.jpg" type="image/jpeg">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A2540",
+                        "accent": "#137fec",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#020617",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply selection:bg-accent/30 scroll-smooth;
+            }
+        }
+        .hero-image-mask {
+            mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+        }
+        .logo-mark {
+            background: linear-gradient(135deg, #0A2540 0%, #137fec 100%);
+        }
+        #back-to-top {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-in-out;
+        }
+        #back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        .header-scrolled {
+            @apply py-3 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md shadow-lg border-slate-200/40 dark:border-slate-800/40;
+        }
+        .header-scrolled .logo-container {
+            @apply scale-90;
+        }
+        .nav-link {
+            @apply relative text-slate-600 dark:text-slate-300 text-sm font-bold transition-all duration-500 ease-in-out hover:text-accent;
+        }
+    </style>
+</head>
+
+<body
+    class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-50 transition-colors duration-300"
+    id="top">
+    <header
+        class="sticky top-0 z-50 w-full bg-white/0 dark:bg-background-dark/0 border-b border-transparent px-6 md:px-12 lg:px-24 xl:px-40 py-6 transition-all duration-500 ease-in-out"
+        id="main-header">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-4 logo-container transition-transform duration-500">
+                <img src="images/profile_3.jpg" class="w-12 h-12 rounded-xl object-cover shadow-lg shadow-primary/20"
+                    alt="Neeraj Chauhan">
+                <div class="flex flex-col">
+                    <h2 class="text-primary dark:text-white text-lg font-extrabold leading-none tracking-tight">Neeraj
+                        Chauhan</h2>
+                    <span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mt-1">HR Leader</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 md:gap-8">
+                <nav class="hidden md:flex items-center gap-9">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </nav>
+                <div class="flex items-center gap-3">
+                    <button
+                        class="hidden md:flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-11 px-5 bg-primary text-white text-sm font-bold leading-normal hover:bg-slate-800 transition-all">
+                        <span class="truncate">Let's Connect</span>
+                    </button>
+                    <button id="mobile-menu-btn"
+                        class="md:hidden p-2 text-primary dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors">
+                        <span class="material-symbols-outlined text-2xl">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu"
+            class="fixed inset-0 z-[60] bg-white/95 dark:bg-background-dark/95 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none">
+            <button id="close-menu-btn"
+                class="absolute top-6 right-6 p-2 text-slate-500 hover:text-primary dark:hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-3xl">close</span>
+            </button>
+            <nav class="flex flex-col items-center gap-8">
+                <a href="index.html"
+                    class="text-3xl font-bold text-primary dark:text-white hover:text-accent transition-colors">Home</a>
+                <a href="about.html"
+                    class="text-3xl font-bold text-slate-600 dark:text-slate-300 hover:text-accent transition-colors">About</a>
+                <a href="contact.html"
+                    class="text-3xl font-bold text-slate-600 dark:text-slate-300 hover:text-accent transition-colors">Contact</a>
+            </nav>
+            <button
+                class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-primary text-white text-lg font-bold shadow-xl hover:bg-slate-800 transition-all mt-4">
+                <span class="truncate">Let's Connect</span>
+            </button>
+        </div>
+    </header>
+    <main class="max-w-[1200px] mx-auto px-6 lg:px-10">
+        <section
+            class="flex flex-col gap-8 py-12 lg:py-24 lg:flex-row items-center border-b border-slate-200/60 dark:border-slate-800">
+            <div class="w-full lg:w-3/5 flex flex-col gap-6 lg:gap-8 lg:pr-10">
+                <div class="flex flex-col gap-4 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 w-fit mx-auto lg:mx-0">
+                        <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+                        <span class="text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider">18+
+                            Years of Excellence</span>
+                    </div>
+                    <h1
+                        class="text-primary dark:text-white text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight">
+                        HR Leader | <span class="text-accent">People Strategy Partner</span>
+                    </h1>
+                    <p
+                        class="text-slate-600 dark:text-slate-400 text-lg lg:text-xl font-medium leading-relaxed max-w-[600px] mx-auto lg:mx-0">
+                        Driving organizational excellence in the education ecosystem. Currently serving as <strong>Group
+                            Head of HR at NEXT IAS</strong>, specializing in HR Strategy, L&amp;D, and Industry
+                        Engagement.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                    <button
+                        class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-primary text-white text-base font-bold hover:shadow-xl hover:bg-slate-800 transition-all">
+                        <span class="truncate">Let's Connect</span>
+                    </button>
+                    <button
+                        class="flex min-w-[200px] gap-2 cursor-pointer items-center justify-center rounded-lg h-14 px-8 border-2 border-slate-200 dark:border-slate-700 text-primary dark:text-white text-base font-bold hover:bg-slate-50 dark:hover:bg-slate-800 hover:border-accent transition-all group">
+                        <span
+                            class="material-symbols-outlined text-xl group-hover:translate-y-0.5 transition-transform">download</span>
+                        <span class="truncate">Download Resume</span>
+                    </button>
+                </div>
+            </div>
+            <div class="w-full lg:w-2/5">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-slate-200/50 dark:bg-slate-800/50 rounded-2xl -z-10 blur-xl"></div>
+                    <div class="relative w-full aspect-[1/1] bg-center bg-no-repeat bg-cover rounded-2xl shadow-2xl overflow-hidden border-8 border-white dark:border-slate-900"
+                        style='background-image: url("images/profile_1.jpg");'>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-24">
+            <div class="mb-16 text-center max-w-3xl mx-auto">
+                <h2 class="text-primary dark:text-white text-4xl font-extrabold tracking-tight mb-4">Professional
+                    Philosophy</h2>
+                <p class="text-slate-500 dark:text-slate-400 text-lg">Institutional trust built on modern agility and
+                    measurable outcomes.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-10 hover:border-accent transition-all duration-300">
+                    <div
+                        class="bg-slate-50 dark:bg-slate-800 w-16 h-16 rounded-xl flex items-center justify-center text-primary dark:text-accent group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined" style="font-size: 36px;">groups</span>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <h3 class="text-primary dark:text-white text-xl font-bold">People-First, but Outcomes-Driven
+                        </h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                            Empathy and culture are foundational, but they must serve the ultimate goal of
+                            organizational growth and measurable success.
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-10 hover:border-accent transition-all duration-300">
+                    <div
+                        class="bg-slate-50 dark:bg-slate-800 w-16 h-16 rounded-xl flex items-center justify-center text-primary dark:text-accent group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined" style="font-size: 36px;">settings_suggest</span>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <h3 class="text-primary dark:text-white text-xl font-bold">Systems over firefighting</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                            Sustainable leadership means building robust frameworks that prevent crises rather than just
+                            reacting to them.
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-10 hover:border-accent transition-all duration-300">
+                    <div
+                        class="bg-slate-50 dark:bg-slate-800 w-16 h-16 rounded-xl flex items-center justify-center text-primary dark:text-accent group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined" style="font-size: 36px;">visibility</span>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <h3 class="text-primary dark:text-white text-xl font-bold">Visibility backed by substance</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                            Authentic leadership requires transparent communication anchored in deep expertise and
+                            undeniable results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-primary -mx-4 md:-mx-40 px-4 md:px-40 overflow-hidden relative">
+            <div
+                class="absolute top-0 right-0 w-[500px] h-[500px] bg-accent opacity-10 blur-[120px] rounded-full -mr-64 -mt-64">
+            </div>
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <span class="text-accent font-bold uppercase tracking-[0.2em] text-sm mb-4 block">Current
+                        Leadership</span>
+                    <h2 class="text-white text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">Group
+                        Head of HR at NEXT IAS</h2>
+                    <p class="text-slate-300 text-lg leading-relaxed mb-8">
+                        Leading human capital strategy for a premier education institution. Scaling operations while
+                        maintaining institutional integrity and driving high-performance benchmarks across the
+                        ecosystem.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-accent">verified</span>
+                            <div>
+                                <h4 class="text-white font-bold text-base">HR Strategy</h4>
+                                <p class="text-slate-400 text-sm">Long-term planning &amp; policy.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-accent">school</span>
+                            <div>
+                                <h4 class="text-white font-bold text-base">L&amp;D</h4>
+                                <p class="text-slate-400 text-sm">Continuous talent development.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-accent">handshake</span>
+                            <div>
+                                <h4 class="text-white font-bold text-base">Industry Engagement</h4>
+                                <p class="text-slate-400 text-sm">Strategic partnerships.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-accent">hub</span>
+                            <div>
+                                <h4 class="text-white font-bold text-base">People Strategy</h4>
+                                <p class="text-slate-400 text-sm">High-performance culture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2 flex flex-col gap-6">
+                    <div class="relative w-full aspect-video bg-center bg-no-repeat bg-cover rounded-3xl shadow-2xl border-4 border-white/10"
+                        style='background-image: url("images/profile_2.jpg");'>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-sm">
+                        <div class="flex flex-col gap-8">
+                            <div class="flex items-center gap-6">
+                                <div class="text-5xl font-black text-accent">18+</div>
+                                <div class="text-slate-200 font-medium leading-tight text-lg">Years of Strategic
+                                    <br />HR Experience
+                                </div>
+                            </div>
+                            <div class="h-px bg-white/10 w-full"></div>
+                            <blockquote class="text-white text-xl italic font-light leading-relaxed">
+                                "In the education ecosystem, we aren't just managing employees; we are building the
+                                architects of the future. Strategy must be as precise as it is compassionate."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 mb-20 mt-24">
+            <div
+                class="bg-white dark:bg-slate-900 rounded-[2.5rem] p-12 md:p-24 border border-slate-200 dark:border-slate-800 shadow-2xl shadow-slate-200/50 dark:shadow-none flex flex-col items-center text-center gap-8 relative overflow-hidden">
+                <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-accent/5 rounded-full blur-3xl"></div>
+                <div class="absolute -left-20 -top-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+                <div class="relative z-10 flex flex-col items-center gap-6">
+                    <div
+                        class="w-16 h-16 bg-slate-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center text-accent mb-2">
+                        <span class="material-symbols-outlined" style="font-size: 40px;">mail</span>
+                    </div>
+                    <h2
+                        class="text-primary dark:text-white text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">
+                        Subscribe to my Newsletter</h2>
+                    <p class="text-slate-500 dark:text-slate-400 text-lg max-w-2xl leading-relaxed">
+                        Join 2,000+ professionals receiving weekly insights on HR trends, talent acquisition, and
+                        building high-performance cultures in the modern ecosystem.
+                    </p>
+                    <div class="mt-4">
+                        <a class="inline-flex min-w-[320px] cursor-pointer items-center justify-center rounded-xl h-16 px-12 bg-primary text-white text-xl font-bold hover:bg-slate-800 hover:shadow-2xl transition-all active:scale-[0.98]"
+                            href="#">
+                            Subscribe to my Newsletter
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-2 mt-2">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-500"></div>
+                        </div>
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Join 2,000+ Professionals
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer
+        class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-12 px-6 md:px-12 lg:px-24 xl:px-40">
+        <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4 text-primary dark:text-white">
+                <img src="images/profile_3.jpg" class="w-10 h-10 rounded-lg object-cover" alt="NC">
+                <span class="text-xl font-extrabold tracking-tight">Neeraj Chauhan</span>
+            </div>
+            <div class="text-slate-500 text-sm font-medium">
+                © 2024 Neeraj Chauhan
+            </div>
+            <div class="flex items-center gap-4">
+                <a class="w-10 h-10 rounded-full bg-slate-50 dark:bg-slate-800 flex items-center justify-center text-slate-500 hover:bg-accent hover:text-white transition-all"
+                    href="https://www.linkedin.com" rel="noopener noreferrer" target="_blank">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0-2.761 2.239-5 5-5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <a class="fixed bottom-8 right-8 w-14 h-14 rounded-full bg-accent text-white flex items-center justify-center shadow-2xl hover:bg-primary transition-all z-50 hover:scale-110 active:scale-95"
+        href="#top" id="back-to-top">
+        <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+    </a>
+    <script>
+        const header = document.getElementById('main-header');
+        const backToTop = document.getElementById('back-to-top');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            const isClosed = mobileMenu.classList.contains('translate-x-full');
+            if (isClosed) {
+                mobileMenu.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            } else {
+                mobileMenu.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
+                document.body.style.overflow = ''; // Restore scrolling
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+        closeMenuBtn.addEventListener('click', toggleMenu);
+
+        // Close menu when clicking links
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 30) {
+                header.classList.add('header-scrolled');
+                header.classList.remove('bg-white/0', 'dark:bg-background-dark/0', 'border-transparent', 'py-6');
+            } else {
+                header.classList.remove('header-scrolled');
+                header.classList.add('bg-white/0', 'dark:bg-background-dark/0', 'border-transparent', 'py-6');
+            }
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
